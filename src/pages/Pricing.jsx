@@ -39,7 +39,7 @@ function Pricing() {
         pricePeriod: '/mo.',
         includesText: 'Everything in Pro, plus:',
         features: ['Unlimited Agent requests', 'Unlimited Tab completions', 'Background Agents', 'Maximum context windows'],
-        buttonText: 'Get Enterprise',
+        buttonText: 'Contact Sales',
         buttonVariant: 'secondary',
     };
     return (

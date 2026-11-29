@@ -164,7 +164,19 @@ body {
     background-color: #333;
 }
 
+.download-button.tertiary {
+    background-color: transparent;
+    color: #333;
+    border: 1px solid #a1a09d;
+}
 
+.download-button.tertiary:hover {
+    background-color: #a1a09d;
+}
+
+.download-button.tertiary:active {
+    background-color: #a1a09d;
+}
 /* --------------------------------------------------------------------------
    Demo label — fixed badge at top of viewport (HTML vs JSX comparison)
    -------------------------------------------------------------------------- */
