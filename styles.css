@@ -1,19 +1,36 @@
+/* ==========================================================================
+   Pricing cards — designer reference
+   Class names in HTML match these selectors (e.g. .card, .download-button)
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   Reset — consistent spacing math across browsers
+   -------------------------------------------------------------------------- */
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    box-sizing: border-box; /* padding counts inside width, not added on top */
 }
 
+
+/* --------------------------------------------------------------------------
+   Page canvas — centered content on warm off-white
+   -------------------------------------------------------------------------- */
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     background-color: #f7f7f4;
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
-    padding: 20px;
+    min-height: 100vh; /* fill viewport height */
+    padding: 20px;     /* breathing room on small screens */
 }
 
+
+/* --------------------------------------------------------------------------
+   Card row — horizontal pair, 24px gap
+   -------------------------------------------------------------------------- */
 .cards-container {
     display: flex;
     flex-direction: row;
@@ -23,9 +40,13 @@ body {
     align-items: flex-start;
 }
 
+
+/* --------------------------------------------------------------------------
+   Single plan card — fixed 320px width, min height for aligned CTAs
+   -------------------------------------------------------------------------- */
 .card {
     display: flex;
-    flex-direction: column;
+    flex-direction: column; /* stacks content + button; button pins to bottom */
     min-height: 380px;
     background-color: #f2f1ed;
     border-radius: 4px;
@@ -39,19 +60,23 @@ body {
     flex-direction: column;
 }
 
+
+/* --------------------------------------------------------------------------
+   Typography — plan name, price, feature copy
+   -------------------------------------------------------------------------- */
 .card-title {
     font-size: 22px;
     line-height: 28px;
     font-weight: 400;
-    color: #26251e;
+    color: #26251e; /* primary text */
     margin-bottom: 8px;
 }
 
 .card-price {
     font-size: 20px;
-    color: rgba(38, 37, 30, 0.5);
+    color: rgba(38, 37, 30, 0.5); /* muted */
     display: inline-flex;
-    align-items: baseline;
+    align-items: baseline; /* aligns $ amount with /mo. */
 }
 
 .card-price-amount {
@@ -61,12 +86,12 @@ body {
 }
 
 .card-price-period {
-    font-size: 14px;
+    font-size: 14px; /* smaller than the dollar amount */
     color: rgba(38, 37, 30, 0.5);
 }
 
 .card-content {
-    margin-bottom: 32px;
+    margin-bottom: 32px; /* space above the button area */
 }
 
 .includes-text {
@@ -75,6 +100,10 @@ body {
     margin: 16px 0px;
 }
 
+
+/* --------------------------------------------------------------------------
+   Feature list — no bullets; checkmark + label per row
+   -------------------------------------------------------------------------- */
 .features-list {
     list-style: none;
     padding: 0;
@@ -95,12 +124,17 @@ body {
     font-weight: 400;
 }
 
+
+/* --------------------------------------------------------------------------
+   Buttons — pill shape; secondary (gray) vs primary (black)
+   margin-top: auto keeps CTAs aligned at card bottom
+   -------------------------------------------------------------------------- */
 .download-button {
     margin-top: auto;
     width: fit-content;
     background-color: #e6e5e0;
     border: none;
-    border-radius: 999px;
+    border-radius: 999px; /* full pill */
     padding: 14px 24px;
     font-size: 16px;
     font-weight: 500;
@@ -130,11 +164,15 @@ body {
     background-color: #333;
 }
 
+
+/* --------------------------------------------------------------------------
+   Demo label — fixed badge at top of viewport (HTML vs JSX comparison)
+   -------------------------------------------------------------------------- */
 .page-label {
     position: fixed;
     top: 16px;
     left: 50%;
-    transform: translateX(-50%);
+    transform: translateX(-50%); /* center horizontally */
     font-size: 14px;
     color: #666;
     background: #fff;
